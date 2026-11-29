@@ -1,9 +1,9 @@
 /* Pagina "Impostazioni": le regole della lega, condivise nel database. */
-import { caricaDati, caricaInfortuni, ricalcola, RUOLI, NOME_RUOLO } from './app.js?v=2b4fe0db';
+import { caricaDati, caricaInfortuni, ricalcola, RUOLI, NOME_RUOLO } from './app.js?v=1b2b03a1';
 import { leggiCfg, salvaCfg, salvaPiano, unisci } from './cfg.js?v=7661d252';
 import { pronto, collegato, inLega, squadra, montaAccesso, esc, quando } from './db.js?v=6824e6b7';
 import { toast, conferma as chiediConferma } from './ui.js?v=2606df5a';
-import { valuta, tabellaModificatore, componiRosa, STRATEGIE, titolariDi } from './consiglio.js?v=9fb97cf2';
+import { valuta, tabellaModificatore, componiRosa, STRATEGIE, titolariDi } from './consiglio.js?v=611fc45c';
 
 const { players, lega } = await caricaDati();
 
