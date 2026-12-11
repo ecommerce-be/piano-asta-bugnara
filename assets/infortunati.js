@@ -4,7 +4,7 @@
 import {
   caricaDati, caricaInfortuni, ricalcola, asta, badgeRuolo,
   giorniAlRientro, gravita, classeGravita, RUOLI,
-} from './app.js?v=a5b02f56';
+} from './app.js?v=80778365';
 import { esc } from './db.js?v=6824e6b7';
 import { leggiCfg } from './cfg.js?v=7661d252';
 import { caricaAsta, statoAsta } from './astaLega.js?v=c262ae13';
