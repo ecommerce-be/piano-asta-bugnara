@@ -7,7 +7,7 @@
      3. COMPOSIZIONE quali 28 comprare, dato il budget e una strategia.
 
    Nessuna dipendenza esterna: gira nel browser in qualche decimo di secondo. */
-import { asta, simulaModificatore, RUOLI, fuoriListone } from './app.js?v=9bac6f15';
+import { asta, simulaModificatore, RUOLI, fuoriListone } from './app.js?v=8f6965c9';
 
 const GIORNATE = 38;
 
